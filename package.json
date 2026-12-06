@@ -7,7 +7,7 @@
     "dev": "turbo run dev-mifes",
     "build": "turbo run build:sspa",
     "preview": "pnpm -C sspa-config preview",
-    "test": "node check-routes.mjs"
+    "test": "node tests/check-routes.mjs"
   },
   "keywords": [],
   "author": "",

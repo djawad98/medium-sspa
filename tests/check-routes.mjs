@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-const read = name => readFileSync(new URL(`./sspa-config/src/${name}`, import.meta.url), 'utf8');
+const read = name => readFileSync(new URL(`../sspa-config/src/${name}`, import.meta.url), 'utf8');
 const { imports } = JSON.parse(read('importMap.dev.json'));
 
 for (const device of ['desktop', 'mobile']) {

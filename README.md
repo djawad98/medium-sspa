@@ -36,3 +36,7 @@ pnpm dev
 Open the URL printed by the `sspa-config` dev server. The local microfrontends use HTTPS. If they fail to mount, check that your browser trusts the local certificates for ports 4200, 5001, and 5002.
 
 The route check verifies each layout's app names against the development import map.
+
+## License
+
+The original sample code is available under the [ISC license](LICENSE). Bundled third-party fonts, icons, logos, and vendor scripts retain their own terms.
